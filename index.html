@@ -14,6 +14,13 @@
     background-repeat: no-repeat;
         }
 
+        .container{
+          background-color:rgba(255, 255, 255, 0.7);
+          border-radius: 20px;
+          width: 650px;
+        }
+
+
     </style>
 </head>
 <body>
@@ -51,11 +58,9 @@
 </nav>
 
 <br><br>
-
-<div class="container">
             <div class="row justify-content-center">
-            <div class="col-lg-10">
-                <table class="table table-bordered table-striped table-light table-hover" style="width:100%;">
+            <div class="col-lg-10 d-flex justify-content-center">
+                <table class="table table-bordered table-striped table-light table-hover" style="width:55%;">
                     <thead>
                         <tr class="text-center align-middle">
                             <th scope="col" class="w-20">Official School Office Hours</th>
@@ -63,11 +68,11 @@
                     </thead>
                 </table>
             </div>      
-                
-<div class="container">
-            <div class="row justify-content-center">
-            <div class="col-lg-10">
-                <table class="table table-bordered table-striped table-light table-hover" style="width:100%;">
+
+  <div class="row">
+     <div class="row justify-content-center">
+            <div class="col-lg-10 d-flex justify-content-center">
+                <table class="table table-bordered table-striped stable-light table-hover" style="width:80%;">
                     <thead>
                         <tr class="text-center align-middle">
                             <th scope="col" class="w-20">Day</th>
@@ -117,5 +122,66 @@
 
                 </table>
             </div>
+            </div>
         </div>
     </div>
+</div>
+
+
+ <div class="row justify-content-center">
+            <div class="col-lg-10 d-flex justify-content-center">
+                <table class="table table-bordered table-striped table-light table-hover" style="width:55%;">
+                    <thead>
+                        <tr class="text-center align-middle">
+                            <th scope="col" class="w-20">Contact Us</th>
+                        </tr>
+                    </thead>
+                </table>
+            </div>      
+
+    <div class="container">
+    <div class="col">
+      <label for="Name"class="form-label">Full Name</label>
+      <input type="text"id="" class="form-control" name="name" placeholder="Enter full name">
+    </div> 
+    <br>
+
+ <div class="col">
+      <label for="Email"class="form-label">Email address</label> 
+      <input type="text"id="" class="form-control" name="email" placeholder="Enter email address">
+    </div> 
+<br>
+    <div class="row">
+    <div class="col">  
+    <label>Grade Level</label> 
+    <select id="Gender" class="form-select" name="Grade Level">
+		<option value="none">Select</option>
+		<option value="Junior Casa">Junior Casa</option>
+		<option value="Junior Advanced Casa">Junior Advanced Casa</option>
+    <option value="Casa">Casa</option>
+    <option value="Grade 1">Grade 1</option>
+    <option value="Grade 2">Grade 2</option>
+		<option value="Grade 3">Grade 3</option>
+    <option value="Grade 4">Grade 4</option>
+    <option value="Grade 5">Grade 5</option>
+    <option value="Grade 6">Grade 6</option>
+    <option value="Grade 7">Grade 7</option>
+    <option value="Grade 8">Grade 8</option>
+    <option value="Grade 9">Grade 9</option>
+    <option value="Grade 10">Grade 10</option>
+    <option value="Grade 11">Grade 11</option>
+    <option value="Grade 12">Grade 12</option>
+    </select>
+   </div>
+</div>
+<br>
+
+<div class="col">
+      <label for="Phone number"class="form-label">Phone Number</label> 
+      <input type="text"id="" class="form-control" name="phone number" placeholder="Enter phone number">
+      <br>
+<a href="#" class="btn btn-success">Submit Enrollment Form</a>
+</div>
+ </div>
+</body>
+</html>
